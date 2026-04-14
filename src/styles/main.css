@@ -1,0 +1,22 @@
+body {
+    font-family: courier;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family:
+}
+
+.startpage {
+    display: grid;
+    grid-template-columns: ;
+    grid-template-areas: ....;
+}
+
+
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+
+
