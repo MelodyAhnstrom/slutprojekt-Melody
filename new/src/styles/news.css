@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+
+body {
+    background-color:#ecdfd3;
+    grid-template-columns: 1fr 1fr;
+    font-family: courier;
+    line-height: 1;
+    font-size: 2.4rem;
+    height: 100vh;
+    text-align: center;
+}
+
+body {
+    background-image: linear-gradient(rgba(0,0,0,0.2)), url("/new/src/images/open-image.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+  /*---------------
+  TEXT RULES-------*/
+
+  h1 {
+    padding: 3rem;
+    color:aliceblue;
+  }
+
+  .text {
+    padding: 3rem;
+    color: aliceblue;
+  }
+

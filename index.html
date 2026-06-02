@@ -1,32 +1,79 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body class="startpage">
+<html lang="sv">
+  <head>
+    <title> Kaffehörnan.se</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   
+    <link rel="stylesheet" href="/src/styles/homepage.css" />
+  </head>
+  <body class="startpage">
     <header>
-        <h1>Välkommen till "café-namn!"</h1>
-        <p>Vi är ett ny öppnat café vid "adressen"! Vill du till ett litet och mysigt café? Då har du kommit rätt!<br>
-        "café-namn" säljer goda delikatesser, allt från kakor till bakverk.
-    Det finns även mysiga uteplatser <br>
-    som är öppet under sommartid.</p>
-    
+      <div class="welcome"><h1>Välkommen till <br>
+        Lilla Kaffehörnan!</h1>
+</div> <br>
+
+      <div class="welcome-text">
+        <p>
+        Vill du ta en fikastund på ett litet och mysigt café? <br> 
+        Då har du kommit rätt! Vi är ett ny öppnat café på torg-gatan! <br />
+        Vi säljer goda delikatesser, allt från kakor till bakverk. 
+        <br />
+        <br>
+        Det finns även mysiga uteplatser som är öppet under sommartid. Det finns dock risk att Alexander sitter där redan... Det vill man inte vara med om. #trauma
+      </p>
+      </div>
+
+      <nav>
+        <menu>
+         <a href="new/index.html" target="blank"> <button class="nav-button"> <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="bell-icon">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 0 0 5.454-1.31A8.967 8.967 0 0 1 18 9.75V9A6 6 0 0 0 6 9v.75a8.967 8.967 0 0 1-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 0 1-5.714 0m5.714 0a3 3 0 1 1-5.714 0" />
+<br></svg>Nyheter</button> </a>
+
+        <a href="open/index.html" target="blank"> <button class="nav-button"> <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="clock-icon">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+</svg> <br>
+Öppettider</button> </a>
+
+        <a href="form/index.html" target="blank">  <button class="nav-button"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="phone">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
+</svg> <br>
+Kontakt</button> </a>
+
+          <a href="about/index.html" target="blank"> <button class="nav-button"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="abt-us">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 0 0 2.625.372 9.337 9.337 0 0 0 4.121-.952 4.125 4.125 0 0 0-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 0 1 8.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0 1 11.964-3.07M12 6.375a3.375 3.375 0 1 1-6.75 0 3.375 3.375 0 0 1 6.75 0Zm8.25 2.25a2.625 2.625 0 1 1-5.25 0 2.625 2.625 0 0 1 5.25 0Z" />
+</svg> <br>
+Om oss</button> </a>
+
+        </menu>
+      </nav>
+
+      <div class="row">
+      <div class="column">
+        <img src="/src/images/cookies.jpg" alt="cookies"> 
+      </div>
+
+      <div class="column">
+        <img src="/src/images/cafe.jpg" alt="cafe">
+      </div>
+      </div>
+
+
     </header>
     <!--TODO: FIXA NAV OCH MAIN!-->
-    <div class="main-nav">
-       <ul>
-        <li><a href="#nyheter">Nyheter</a></li>
-        <li><a href="#öppettider">Öppettider</a></li> 
-        <li><a href="#kontakt">Kontakt</a></li>
-        <li><a href="#om oss">Om oss!</a></li>
-       </ul>      
-    </div>
 
-    <main class="gallery">
-
-    </main>
+    <main class="gallery"></main>
     <!-- SKA FOOTER VARA MED?-->
-</body>
+     
+    <footer class="footer-startpage">
+       <div class="ex3"> <p>Följ oss gärna på våra sociala medier!</p> </div>
+     
+    <div class="socialmedia-links"
+     <button> <a href="url">Instagram</a> </button>
+     <button> <a href="url">TikTok</a> </button>
+     <button> <a href="url">Facebook</a> </button>
+    </div>
+ </footer>
+
+  </body>
 </html>

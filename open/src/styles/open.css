@@ -1,0 +1,19 @@
+/*----------------
+GENERAL RULES-------*/
+html {
+    font-size: 62.5%;
+}
+
+body {
+    background-color:#ecdfd3;
+    grid-template-columns: 1fr 1fr;
+    font-family: courier;
+    line-height: 1;
+    font-size: 2.4rem;
+    height: 100vh;
+    text-align: center;
+}
+
+h1 {
+    padding: 4rem;
+}
